@@ -7,7 +7,7 @@ pool:
 
 variables:
   dockerRegistryServiceConnection: 'acr-service-connection'
-  containerRegistry: 'adrstorage.azurecr.io'
+  containerRegistry: 'gsklbareg.azurecr.io..io'
   imageRepository: 'trainingcloudhub'
   dockerfilePath: '$(Build.SourcesDirectory)/Dockerfile'
   buildContext: '$(Build.SourcesDirectory)'
